@@ -1,0 +1,13 @@
+.git
+node_modules
+.venv
+venv
+Mangrove_Project
+models
+model_output
+output
+csv data
+*.tif
+*.tiff
+rf_test_predictions_*.csv
+docs
